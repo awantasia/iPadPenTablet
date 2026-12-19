@@ -1,0 +1,16 @@
+# Python & PyInstaller
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+host-server/build/
+*.spec
+dist/
+
+# Xcode / macOS
+ipad-app/build/
+ipad-app/*.xcodeproj/
+.DS_Store
+
+# Windows
+Thumbs.db
