@@ -25,18 +25,13 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.local.ipadpentablet
         PRODUCT_NAME: iPadPenTablet
-        INFOPLIST_KEY_CFBundleDisplayName: iPadPenTablet
-        INFOPLIST_KEY_UIRequiresFullScreen: YES
-        INFOPLIST_KEY_UIStatusBarHidden: YES
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
-        INFOPLIST_KEY_UIInterfaceOrientation: UIInterfaceOrientationLandscapeLeft
-        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
+        GENERATE_INFOPLIST_FILE: NO
         CODE_SIGN_IDENTITY: ""
         CODE_SIGNING_REQUIRED: NO
         CODE_SIGNING_ALLOWED: NO
         ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
     info:
-      path: Sources/Info.plist
+      path: Info.plist
       properties:
         CFBundleDisplayName: iPadPenTablet
         CFBundleShortVersionString: "1.0.0"

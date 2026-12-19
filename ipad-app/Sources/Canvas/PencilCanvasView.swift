@@ -287,7 +287,7 @@ final class PencilSurfaceUIView: UIView, UIPencilInteractionDelegate {
 
         var tx: Int16 = 0
         var ty: Int16 = 0
-        if #available(iOS 16.1, *) {
+        if #available(iOS 16.4, *) {
             let az = recognizer.azimuthAngle(in: self)
             (tx, ty) = TiltMath.computeTilt(altitude: recognizer.altitudeAngle, azimuth: az)
         }

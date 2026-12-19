@@ -165,7 +165,7 @@ struct ControlBarView: View {
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 8)
-        .background(.ultraThinMaterial.opacity(0.92))
+        .background(.ultraThinMaterial)
         .background(Color(red: 0.08, green: 0.09, blue: 0.12).opacity(0.85))
         .overlay(
             Rectangle()
